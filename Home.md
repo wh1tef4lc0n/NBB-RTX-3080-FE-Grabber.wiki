@@ -25,7 +25,7 @@ Follow this guide, if you are **not** registered to NBB. If you are, skip to the
 08. You will be redirected to the login page, click `Anmelden` and ensure, that you checked `Angemeldet bleiben`.
 09. You will be redirected to the shipping details page, click `Adresse wählen`.
 10. Now chose any payment method down below. The scripts default payment method is `Kauf auf Rechnung [Klarna]`. If you wish to chose another payment method, you will need to follow the steps as given on the page.
-11. Download Klarna from the [Google Play Store](https://play.google.com/store/apps/details?id=com.myklarnamobile) `https://play.google.com/store/apps/details?id=com.myklarnamobile` or the the [App Store](https://apps.apple.com/de/app/klarna-shop-now-pay-later/id1115120118) `https://apps.apple.com/de/app/klarna-shop-now-pay-later/id1115120118`.
+11. If you wish to keep the default payment method, download Klarna from the [Google Play Store](https://play.google.com/store/apps/details?id=com.myklarnamobile) `https://play.google.com/store/apps/details?id=com.myklarnamobile` or the the [App Store](https://apps.apple.com/de/app/klarna-shop-now-pay-later/id1115120118) `https://apps.apple.com/de/app/klarna-shop-now-pay-later/id1115120118`.
 12. Setup the App the instructions tell you to.
 
 ***
