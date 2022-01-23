@@ -6,10 +6,20 @@ This script allows you to automatically buy the RTX 3080 FE for the MSRP of 719,
 ***
 ### Requirements:
 
-- Python 3.10.2
-- Selenium
-- Selenium Web Driver
-- Auto Log In account on NBB & pre saved payment method
+01. Python 3.10.2
+02. Selenium
+03. Selenium Web Driver
+04. Auto Log In account on NBB & pre saved payment method
+***
+### Preperation Guide:
+
+Follow this guide, if you are **not** registered to NBB. If you are, skip to the **Installation Guide** below.
+
+01. Open [Notebooksbilliger](https://www.notebooksbilliger.de/kundenkonto/anmelden/regis/register) `https://www.notebooksbilliger.de/kundenkonto/anmelden/regis/register`. This link will lead you straight to the registration page.
+02. Fill out everything.
+03. Register by clicking `Weiter`.
+04. Google Chrome will ask you to save your e-mail and passwort. Click `OK`.
+05. Login to NBB and make sure to check `Angemeldet bleiben`.
 ***
 ### Installation Guide:
 
