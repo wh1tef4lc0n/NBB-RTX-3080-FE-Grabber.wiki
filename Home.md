@@ -13,4 +13,10 @@ This script allows you to automatically buy the RTX 3080 FE for the MSRP of 719,
 ***
 ### Installation Guide:
 
+This installation guide is very detailed.
+
+01. Download [Python 3.10.2](https://www.python.org/downloads/) `https://www.python.org/downloads/`.
+02. Press the `Windows Key`.
+03. Type in `cmd`.
+
 
