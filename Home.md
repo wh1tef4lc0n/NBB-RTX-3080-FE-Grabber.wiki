@@ -1,16 +1,16 @@
 ## NBB RTX 3080 FE Grabber
 
-**### About this project:**
+### About this project:
 
 This script allows you to automatically buy the RTX 3080 FE for the MSRP of 719,00€ from [notebooksbilliger](https://notebooksbilliger.de) (NBB), the official german distributor and partner of NVIDIA.
 ***
-**### Requirements**
+### Requirements:
 
 - Python 3.10.2
 - Selenium
 - Selenium Web Driver
 - Auto Log In account on NBB & pre saved payment method
 ***
-**### Installation Guide **
+### Installation Guide:
 
 
