@@ -19,7 +19,7 @@ If you are being asked to continue, always make sure to type in `y`.
 01. Download [Python 3.10.2](https://www.python.org/downloads/) `https://www.python.org/downloads/`.
 02. Press the `Windows Key`.
 03. Type in `cmd`.
-04. Type in `pip install selenium` & hit enter.
-05. Type in `pip install webdriver_manager` & hit enter.
+04. Type in `pip install selenium`.
+05. Type in `pip install webdriver_manager`.
 
 
