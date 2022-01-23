@@ -14,9 +14,12 @@ This script allows you to automatically buy the RTX 3080 FE for the MSRP of 719,
 ### Installation Guide:
 
 This installation guide is very detailed.
+If you are being asked to continue, always make sure to type in `y`.
 
 01. Download [Python 3.10.2](https://www.python.org/downloads/) `https://www.python.org/downloads/`.
 02. Press the `Windows Key`.
 03. Type in `cmd`.
+04. Type in `pip install selenium` & hit enter.
+05. Type in `pip install webdriver_manager` & hit enter.
 
 
