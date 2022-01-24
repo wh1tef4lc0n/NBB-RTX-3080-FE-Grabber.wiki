@@ -38,7 +38,7 @@ If you are being asked to continue, always make sure to type in `y`.
 03. Type in `cmd`and hit enter.
 04. Type in `pip install selenium` and hit enter.
 05. Type in `pip install webdriver_manager` and hit enter.
-06. 
+06. On Github: Go to `<> Code` and click on 
 ***
 ### Running the script:
 
