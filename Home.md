@@ -40,11 +40,9 @@ If you are being asked to continue, always make sure to type in `y`.
 05. Type in `pip install webdriver_manager` and hit enter.
 06. On Github: Go to `<> Code`. 
 07. Locate the green button that says `Code`.
-08. Click on `Download as zip`.
-***
-### Running the script:
+08. Click on `Download ZIP`.
+09. Once the download has finished, unzip the folder.
 
-01. 
 
 
 
