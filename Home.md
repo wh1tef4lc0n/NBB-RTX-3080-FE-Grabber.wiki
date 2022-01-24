@@ -5,6 +5,8 @@
 This script allows you to automatically buy the RTX 3080 FE for the MSRP of 719,00€ from [notebooksbilliger](https://notebooksbilliger.de) (NBB), the official german distributor and partner of NVIDIA.
 
 The script will notify you, when the RTX 3080 FE is in stock on NBB and will automatically buy it for you, while being completely undetected.
+
+It's free. Made from gamer for gamers. Don't be evil and don't use it to buy the entire stock. If you do, imma beat yo ass. 
 ***
 ### Requirements:
 
